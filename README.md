@@ -336,7 +336,7 @@ cohens_d = (no_disc.mean() - with_disc.mean()) / np.sqrt(
 Statistics & Operations Research Undergraduate
 University of Peradeniya, Sri Lanka
 
-🔗 [LinkedIn](www.linkedin.com/in/pmthushanijayasena)
+🔗 [LinkedIn](https:www.linkedin.com/in/pmthushanijayasena)
 🐙 [GitHub](https://github.com/thushanij)
 
 ---
